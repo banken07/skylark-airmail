@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skylark Airmail — a golden-hour flight game</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720"></canvas>
+  <div id="banner" aria-live="polite"></div>
+  <section id="title-card">
+    <h1>SKYLARK<br><span>AIRMAIL</span></h1>
+    <p class="tagline">Thread the lantern rings over the archipelago,<br>then bring her home to the lit runway.</p>
+    <ul class="controls">
+      <li><b>W / S</b> throttle</li>
+      <li><b>A D</b> or <b>← →</b> bank &amp; turn</li>
+      <li><b>↑ ↓</b> climb &amp; dive</li>
+      <li><b>Mouse</b> gentle steer</li>
+      <li><b>F</b> flaps &nbsp;<b>G</b> gear &nbsp;<b>Space</b> brake</li>
+      <li><b>C</b> cockpit / chase &nbsp;<b>P</b> pause &nbsp;<b>R</b> restart</li>
+    </ul>
+    <button id="takeoff" type="button">▶ &nbsp;TAKE OFF</button>
+    <p class="fine">Three sorties: Lantern Run · Storm Post · Dusk Delivery. Fuel burns, airframes bend — land gently.</p>
+  </section>
+  <section id="debrief" hidden>
+    <h2 id="debrief-title">Sortie complete</h2>
+    <p id="debrief-body"></p>
+    <button id="again" type="button">FLY AGAIN</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
